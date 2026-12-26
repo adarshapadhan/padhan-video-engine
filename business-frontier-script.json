@@ -1,0 +1,361 @@
+{
+ "title": "How One Trader Bankrupted A 233-Year-Old Bank In Weeks",
+ "description": "In early nineteen ninety-five, a two-hundred-and-thirty-three-year-old merchant bank that financed the Napoleonic Wars and held the personal accounts of Queen Elizabeth the Second vanished from existence. The culprit was not a hostile corporate takeover or a geopolitical crisis, but a twenty-eight-year-old plasterer's son trading index futures on a Singapore trading floor.\n\nOperating with unchecked authority over both his own front-office trades and back-office clearing settlements, Nick Leeson concealed mounting speculative disasters inside a hidden error account designated five eights. While senior management in London believed their star trader was minting millions in risk-free arbitrage profits, Leeson was quietly staking the firm's entire balance sheet on an increasingly desperate gamble.\n\nThis documentary uncovers the architecture of deception behind the collapse of Barings Bank, the high-stakes derivatives strategy that nearly broke even, and the catastrophic natural disaster in Japan that finally shattered the illusion overnight.",
+ "tags": [
+  "Barings Bank",
+  "Nick Leeson",
+  "Finance Documentary",
+  "Wall Street History",
+  "Rogue Trader",
+  "Banking Collapse",
+  "Nikkei 225",
+  "Financial Crisis",
+  "Derivatives Trading",
+  "Singapore Finance",
+  "Kobe Earthquake",
+  "Business Documentary",
+  "Merchant Banking",
+  "Bank of England",
+  "True Crime Business"
+ ],
+ "thumbnail_text": "BANKRUPT IN WEEKS",
+ "thumbnail_img": "A sweating young Caucasian trader in a crumpled business shirt and loosened patterned tie staring outward in sheer panic inside a dim trading room with scattered printouts and empty teacups.",
+ "short_title": "How One Trader Destroyed Britain's Oldest Bank",
+ "long": [
+  {
+   "id": "s01",
+   "text": "On a sticky Thursday afternoon in February nineteen ninety-five, a twenty-eight-year-old Englishman dropped a single sheet of paper onto his vacant desk, walked out of a Singapore skyscraper, and vanished into the crowd.",
+   "img": "Cinematic wide shot of a young British man in a gray business suit walking away from a modern glass office tower in Singapore, late afternoon hazy sunlight, shallow depth of field.",
+   "overlay": "February 1995"
+  },
+  {
+   "id": "s02",
+   "text": "Written across the white page in black ink were just three handwritten words: I am sorry.",
+   "img": "Close-up macro shot of a white paper note resting on a dark executive wooden desk, beside a heavy fountain pen, soft office lighting.",
+   "overlay": "I'm Sorry"
+  },
+  {
+   "id": "s03",
+   "text": "Within seventy-two hours, those three words brought down Barings Bank, the most prestigious financial institution on Earth.",
+   "img": "Low-angle exterior shot of a grand stone neoclassical banking palace in the City of London under an overcast sky.",
+   "chapter": "The Sixth Power"
+  },
+  {
+   "id": "s04",
+   "text": "Founded on Christmas Day seventeen sixty-two, Barings had survived the Napoleonic Wars, funded the United States during the Louisiana Purchase, and managed the personal savings of Queen Elizabeth the Second.",
+   "img": "A moody, atmospheric shot of an opulent eighteenth-century wood-paneled banking hall with brass chandeliers and leather-bound ledger books.",
+   "overlay": "1762"
+  },
+  {
+   "id": "s05",
+   "text": "A French diplomat once proclaimed that Europe had six great powers: England, France, Prussia, Austria, Russia, and Baring Brothers.",
+   "img": "Painting-like cinematic view of an empty boardroom lined with gilded oil portraits of Victorian aristocrats, soft shaft of window light across the mahogany table."
+  },
+  {
+   "id": "s06",
+   "text": "Yet its two-century legacy was completely vaporized in weeks by Nicholas Leeson, the son of a plasterer who grew up in a Watford council flat and entered high finance without a university degree.",
+   "img": "Medium portrait shot of a young Englishman in his late twenties wearing a rumpled collared shirt, looking tense against a blurred commercial corridor."
+  },
+  {
+   "id": "s07",
+   "text": "In nineteen ninety-two, Barings dispatched Leeson to the bustling trading floor of the Singapore International Monetary Exchange.",
+   "img": "Wide angle of a bustling early nineties trading floor filled with energetic brokers in vibrant jackets shouting orders and gesturing wildly, overhead commercial lights.",
+   "overlay": "Singapore"
+  },
+  {
+   "id": "s08",
+   "text": "His official mission was conservative: executing low-risk arbitrage, capturing micro-second price gaps between the stock exchanges of Singapore and Osaka.",
+   "img": "Close-up of a trader's hands in a patterned trading jacket frantically writing price figures on a paper ticket with a black ballpoint pen."
+  },
+  {
+   "id": "s09",
+   "text": "It was designed to yield modest, guaranteed pennies without risking corporate balance sheets. But management had handed Leeson a fatal structural weapon.",
+   "img": "Cinematic eye-level shot of an empty glass corner office overlooking the misty skyline of downtown Singapore at dawn."
+  },
+  {
+   "id": "s10",
+   "text": "He was designated Head of Trading and Head of Settlements simultaneously. He booked his own trades, and he reconciled his own books.",
+   "img": "A solitary young trader sitting alone at a wide trading desk surrounded by stacks of paper folders and stationery binders, dim atmospheric lighting.",
+   "chapter": "Account 88888"
+  },
+  {
+   "id": "s11",
+   "text": "There was no independent supervisor on site to verify what was real, and what was fiction.",
+   "img": "Low-angle shot through an interior glass partition showing empty office desks and flickering overhead fluorescent tubes."
+  },
+  {
+   "id": "s12",
+   "text": "The catastrophe began not with greed, but with a rookie mistake. In July nineteen ninety-two, an inexperienced clerk Leeson hired mistakenly bought contracts instead of selling them, racking up a twenty-thousand-pound loss.",
+   "img": "A nervous young Asian female clerk looking down at a paper order slip on an active trading desk, chaotic background motion blur."
+  },
+  {
+   "id": "s13",
+   "text": "Terrified that reporting the loss would ruin his standing with London, Leeson buried it inside an obscure internal error ledger: account number five eights.",
+   "img": "Close-up of a hand opening a thick manila folder holding pristine paper transaction ledgers on a wooden desk."
+  },
+  {
+   "id": "s14",
+   "text": "In Chinese culture, eight is a sacred symbol of fortune and wealth. But on the floor, account five eights was programmed to remain hidden from daily automated reports sent to London.",
+   "img": "A quiet, shadowy filing room in an office basement with tall metal cabinets receding into darkness."
+  },
+  {
+   "id": "s15",
+   "text": "Leeson intended to make the twenty thousand pounds back through personal trades within days. Instead, every recovery bet went backward.",
+   "img": "A young British trader rubbing his tired eyes in exhaustion under harsh office lights, rumpled trading jacket on the chair."
+  },
+  {
+   "id": "s16",
+   "text": "To hide the expanding hole, he made larger wagers. By the end of nineteen ninety-two, the secret deficit hit two million pounds. By late nineteen ninety-three, it crossed twenty-three million.",
+   "img": "Over-the-shoulder shot of a trader staring out of a rain-streaked floor-to-ceiling glass window at the night skyline of Singapore.",
+   "overlay": "\u00a323 Million Loss"
+  },
+  {
+   "id": "s17",
+   "text": "Yet up in London, executives saw only pure gold.",
+   "img": "Wide cinematic shot of an elegant London private club room with leather armchairs and high ceilings, men in tailored suits conversing quietly."
+  },
+  {
+   "id": "s18",
+   "text": "Whenever Leeson made a winning trade, he booked it into Barings' public house accounts. Whenever he lost, he swept it into five eights.",
+   "img": "Close-up of fingers sorting paper invoices, cleanly separating white papers into two distinct piles on a polished desk."
+  },
+  {
+   "id": "s19",
+   "text": "On paper, the twenty-seven-year-old was generating ten million pounds in profit, single-handedly accounting for nearly one-fifth of the bank's entire worldwide earnings.",
+   "img": "A well-dressed British executive in a bespoke navy suit raising a crystal glass of water at a conference table, warm interior glow."
+  },
+  {
+   "id": "s20",
+   "text": "Peter Baring, the bank's aristocratic chairman, beamed to colleagues that making money in securities was actually surprisingly easy.",
+   "img": "Close-up profile of an older aristocratic British gentleman in gold-rimmed glasses smiling serenely in an oak-paneled boardroom.",
+   "chapter": "The House of Cards"
+  },
+  {
+   "id": "s21",
+   "text": "By the end of nineteen ninety-four, the hidden losses in five eights exploded to two hundred and eight million pounds\u2014nearly half of Barings' entire corporate capital.",
+   "img": "A dim, empty office trading floor at night, paper tickets and crumpled faxes scattered across carpeted floors.",
+   "overlay": "\u00a3208 Million Loss"
+  },
+  {
+   "id": "s22",
+   "text": "When internal auditors showed up in Singapore to examine a missing fifty-million-pound line item, Leeson did not panic. He improvised.",
+   "img": "A pair of office scissors and an open glue stick sitting beside printed letterhead documents on a brightly lit desk."
+  },
+  {
+   "id": "s23",
+   "text": "Late one evening, he took a genuine Citibank confirmation, cut out the corporate signature with scissors, glued it onto a fake confirmation letter, and repeatedly photocopied the page to smudge the seams.",
+   "img": "Cinematic close-up of a photocopy machine lid illuminating a room with green and white light as it scans a document."
+  },
+  {
+   "id": "s24",
+   "text": "He faxed the page to himself to generate a transmission header and handed the grainy paper to the auditors. They stamped it, approved his books, and flew home.",
+   "img": "A fax machine dispensing a thermal paper sheet into a plastic tray inside a deserted office cubicle."
+  },
+  {
+   "id": "s25",
+   "text": "Now, Leeson needed cash to fund the daily margin calls demanded by the Singapore exchange. To raise millions fast, he deployed the most dangerous instrument in finance: the short straddle.",
+   "img": "A low-angle view looking upward at modern concrete and steel skyscrapers in Singapore against heavy gray storm clouds."
+  },
+  {
+   "id": "s26",
+   "text": "He sold massive volumes of put and call options on the Japanese Nikkei two hundred and twenty-five index, pocketing tens of millions in upfront premiums.",
+   "img": "A focused close-up of a trader's face illuminated by bright desk lamps, sweat visible at his brow, shouting instructions into a telephone receiver."
+  },
+  {
+   "id": "s27",
+   "text": "The wager relied on a single assumption: the Japanese stock market had to remain calm, trading sideways near nineteen thousand points.",
+   "img": "Exterior dusk shot of an empty Tokyo street crossing with damp pavement reflecting ambient city lights, calm and quiet.",
+   "overlay": "Nikkei 19,000"
+  },
+  {
+   "id": "s28",
+   "text": "If the Nikkei held steady through the spring expiry, the options would expire worthless. Leeson would pocket the entire cash hoard and wipe out the secret deficit for good.",
+   "img": "A solitary desk lamp casting light over open financial ledgers and half-drank cups of black coffee in an empty office."
+  },
+  {
+   "id": "s29",
+   "text": "By early January nineteen ninety-five, his plan was miraculously within reach. Japanese markets were quiet, and the historical black hole was on the verge of closing.",
+   "img": "Cinematic wide view of the Tokyo skyline at night, tranquil and sprawling under a deep navy sky.",
+   "chapter": "Act of God"
+  },
+  {
+   "id": "s30",
+   "text": "Then came the catastrophe no financial model could ever predict.",
+   "img": "A sudden low-angle ground-level shot of cracked asphalt and shattered masonry rubble in an urban Japanese avenue at sunrise."
+  },
+  {
+   "id": "s31",
+   "text": "At five forty-six in the morning on Tuesday, January seventeenth, nineteen ninety-five, a magnitude six point nine earthquake struck the port city of Kobe.",
+   "img": "A dramatic wide view of an overturned elevated concrete highway section lying collapsed onto its side in Kobe, morning smoke rising.",
+   "overlay": "January 17, 1995"
+  },
+  {
+   "id": "s32",
+   "text": "Over six thousand people lost their lives, and hundred-billion-dollar infrastructure damage shattered the industrial heart of Japan.",
+   "img": "Distant cinematic shot of damaged industrial harbor cranes and twisted warehouse steel along the water's edge in Kobe under gray dawn skies."
+  },
+  {
+   "id": "s33",
+   "text": "When trading floors opened hours later, the Tokyo stock market went into an uncontrollable tailspin.",
+   "img": "A crowded trading pit in Asia with floor runners in brightly colored jackets screaming in distress, papers flying into the air."
+  },
+  {
+   "id": "s34",
+   "text": "The Nikkei dropped over one thousand points in days, plunging straight through eighteen thousand and tearing Leeson's short straddles to shreds.",
+   "img": "Tight close-up on Leeson\u2019s wide, bloodshot eyes staring fixedly into space on the Singapore trading floor."
+  },
+  {
+   "id": "s35",
+   "text": "Every single point drop drained millions of dollars directly out of Barings' capital.",
+   "img": "A vintage dot-matrix office printer relentlessly spitting out folded reams of continuous white paper into an overflowing basket."
+  },
+  {
+   "id": "s36",
+   "text": "Instead of cutting his losses, Leeson doubled down on the gambler's fallacy. He believed the sell-off was an irrational panic that would rebound on post-disaster rebuilding.",
+   "img": "A frantic young trader in a loosened necktie gripping two black telephones against both ears simultaneously, yelling orders.",
+   "chapter": "The Martingale Bet"
+  },
+  {
+   "id": "s37",
+   "text": "Using Barings' credit line, he bought index futures by the thousands while aggressively shorting Japanese government bonds, attempting to single-handedly hold up the stock market.",
+   "img": "A sea of discarded yellow and blue trading slips scattered inches deep across the floor of an exchange pit."
+  },
+  {
+   "id": "s38",
+   "text": "By mid-February, Leeson personally controlled over forty-nine percent of the entire Singapore Nikkei futures market and eighty-five percent of its government bond volume.",
+   "img": "A silhouette of a lone broker standing at a glass balcony looking down at an immense, cavernous financial trading hall.",
+   "overlay": "49% of Market"
+  },
+  {
+   "id": "s39",
+   "text": "The Nikkei did not bounce. It collapsed further, falling below seventeen thousand five hundred. Japanese bond prices surged in a flight to safety, handing him a fatal double blow.",
+   "img": "Rain pouring down against an exterior windowpane of a commercial high-rise, blurring the city lights outside into dark streaks."
+  },
+  {
+   "id": "s40",
+   "text": "Desperate for margin cash, Leeson pleaded for emergency transfers from London, claiming he was settling trades for an ultra-wealthy private client.",
+   "img": "A close-up of a hand stamping an urgent wire transfer authorization slip on a dark mahogany desk."
+  },
+  {
+   "id": "s41",
+   "text": "Incredibly, London executives wired over eight hundred and fifty million dollars\u2014more than double Barings' entire capital and reserves\u2014without verifying the client's identity.",
+   "img": "An imposing stone banking facade on Threadneedle Street in London, shadowed and looming in the late afternoon drizzle."
+  },
+  {
+   "id": "s42",
+   "text": "By February twenty-third, the cash was gone. An auditor arrived from London to inspect the figures, and Leeson knew his time was measured in minutes.",
+   "img": "A deserted Singapore executive office with an open laptop bag and an empty coffee mug left behind on a glass table."
+  },
+  {
+   "id": "s43",
+   "text": "He and his wife slipped out of the tower, crossed the border into Malaysia, and checked into a remote luxury beach resort in Borneo to read the headlines of their own manhunt.",
+   "img": "A remote tropical beach in Borneo at twilight, quiet ocean waves lapping against dark sand beneath palm trees.",
+   "chapter": "The One Pound Sale"
+  },
+  {
+   "id": "s44",
+   "text": "Over that weekend, the Governor of the Bank of England convened an emergency midnight summit with twenty rival banking chiefs, begging for a private rescue.",
+   "img": "A long dark boardroom table inside the Bank of England surrounded by empty high-backed leather chairs, crystal decanters in the background."
+  },
+  {
+   "id": "s45",
+   "text": "When they uncovered the true deficit in account five eights, every single bank walked away. The black hole was eight hundred and twenty-seven million pounds.",
+   "img": "Close-up of a senior British banker's aged hands holding his forehead in despair over a stack of balance sheets.",
+   "overlay": "\u00a3827 Million Loss"
+  },
+  {
+   "id": "s46",
+   "text": "On Sunday night, February twenty-sixth, nineteen ninety-five, Barings Bank was declared insolvent.",
+   "img": "Low-angle exterior view of heavy wrought-iron gates closed and padlocked shut in front of a historic London bank entrance."
+  },
+  {
+   "id": "s47",
+   "text": "One week later, the Dutch financial group ING bought the entire two-hundred-and-thirty-three-year-old institution, its global assets, and its historic name for the symbolic price of exactly one pound.",
+   "img": "Close-up of a single shiny British one-pound coin resting flat on a polished dark mahogany table, studio lighting.",
+   "overlay": "Sold for \u00a31"
+  },
+  {
+   "id": "s48",
+   "text": "Days later, German border police boarded a Royal Brunei airliner in Frankfurt and arrested Leeson in business class as he tried to hide behind a paperback novel.",
+   "img": "German tactical police officers in dark green uniforms boarding an aircraft doorway on a wet tarmac under floodlights."
+  },
+  {
+   "id": "s49",
+   "text": "Extradited back to Singapore, Leeson pleaded guilty to cheating and forgery, serving three and a half years inside Changi Prison.",
+   "img": "A stark, narrow concrete prison corridor with bare white walls and heavy steel doors, cool fluorescent lighting."
+  },
+  {
+   "id": "s50",
+   "text": "The Baring dynasty lost their entire family fortune, executive bonuses were cancelled, and top management was permanently barred from finance.",
+   "img": "An empty high-ceilinged mansion library with dust sheets covering Victorian antique armchairs and book collections."
+  },
+  {
+   "id": "s51",
+   "text": "A post-mortem investigation revealed that across Barings' entire London board, not a single senior executive actually understood how financial futures and options operated.",
+   "img": "A dimly lit corporate boardroom with abandoned water glasses, folded notebooks, and pens left on the table.",
+   "chapter": "Blind Trust"
+  },
+  {
+   "id": "s52",
+   "text": "They had entrusted the kingdom's oldest bank to a single young clerk simply because his phantom numbers looked too miraculous to question.",
+   "img": "A solitary silhouette of a young man looking through the tall glass windows of an empty skyscraper high above a misty metropolis at night."
+  },
+  {
+   "id": "s53",
+   "text": "Subscribe to Business Frontier for more untold stories of the deals, titans, and blunders that shaped modern business.",
+   "img": "A wide cinematic establishing shot of the London financial district skyline at twilight, mist rolling over the River Thames."
+  }
+ ],
+ "short": [
+  {
+   "id": "h01",
+   "text": "In nineteen ninety-five, a two-hundred-and-thirty-three-year-old merchant bank that financed the Napoleonic Wars was erased in weeks by a twenty-eight-year-old trader.",
+   "img": "Cinematic low-angle shot of a grand stone bank building in historic London under dark storm clouds.",
+   "overlay": "Barings Bank"
+  },
+  {
+   "id": "h02",
+   "text": "Operating out of Singapore, Nick Leeson was tasked with low-risk price arbitrage.",
+   "img": "A young British trader in a colorful trading vest talking urgently on a floor phone amid chaotic market crowds."
+  },
+  {
+   "id": "h03",
+   "text": "Instead, he buried an avalanche of mounting speculative losses inside a secret error ledger: account five eights.",
+   "img": "Close-up of hands typing frantic figures into a vintage beige computer terminal in a dim office.",
+   "overlay": "Account 88888"
+  },
+  {
+   "id": "h04",
+   "text": "By January nineteen ninety-five, he was betting that the Japanese Nikkei index would stay calm, hoping options premiums would quietly erase his hole.",
+   "img": "Dusk view over an urban Tokyo street with neon reflections, quiet and calm."
+  },
+  {
+   "id": "h05",
+   "text": "Then, the Kobe earthquake shattered Japan.",
+   "img": "A dramatic ground-level shot of cracked roadways and damaged urban concrete in morning smoke.",
+   "overlay": "Kobe Quake"
+  },
+  {
+   "id": "h06",
+   "text": "As the Nikkei plunged, Leeson doubled down, personally hoarding half the market until his losses breached eight hundred and twenty-seven million pounds.",
+   "img": "Close-up of a young trader staring wide-eyed at empty desks covered in trading paper slips."
+  },
+  {
+   "id": "h07",
+   "text": "Leaving behind a note reading 'I am sorry', he fled across Asia.",
+   "img": "A macro shot of a white paper note reading I am sorry on a dark wood desk.",
+   "overlay": "I'm Sorry"
+  },
+  {
+   "id": "h08",
+   "text": "Days later, Queen Elizabeth's personal bank was sold to ING for exactly one pound.",
+   "img": "A shiny British one-pound coin sitting on a polished mahogany surface under a single spotlight.",
+   "overlay": "Sold for \u00a31"
+  },
+  {
+   "id": "h09",
+   "text": "Full story on Business Frontier.",
+   "img": "A wide cinematic twilight view of London high-rise financial buildings reflected in the River Thames."
+  }
+ ]
+}
